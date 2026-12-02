@@ -1,15 +1,20 @@
+
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 venv/
+.venv/
 .env
-*.pkl
 
 # Conda
 .conda/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Machine Learning models
+*.pkl
+*.joblib
 
 # React
 node_modules/

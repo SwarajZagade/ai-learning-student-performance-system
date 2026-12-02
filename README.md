@@ -3,9 +3,7 @@
 
 ## Project Overview
 
-An AI-powered education platform that analyzes student
-performance, identifies learning gaps, and recommends
-personalized learning paths.
+An AI-powered education platform that analyzes student performance, identifies learning gaps, and recommends personalized learning paths.
 
 ## Objectives
 
@@ -32,7 +30,3 @@ personalized learning paths.
 ## Project Status
 
 Day 1 - Initial project setup completed.
-
-## Developer
-
-Computer Engineering Graduate
